@@ -1,5 +1,1 @@
-<p align="center">
-  <a href="https://github.com/Alttrest/Nebula-Team">
-    <img src="https://github-readme-svg-ten.vercel.app/api?username=Alttrest&repo=Nebula-Team&theme=dark" alt="Nebula-Team Stats" />
-  </a>
-</p>
+<div align="center">\n  <a href="https://github.com/Alttrest/Nebula-Team">\n    <img src="readme.svg" alt="Nebula-Team" width="100%"/>\n  </a>\n</div>\n
